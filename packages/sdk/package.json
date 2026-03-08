@@ -1,0 +1,18 @@
+{
+  "name": "polybridge",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@polybridge/core": "workspace:*",
+    "@polybridge/plugin-python": "workspace:*",
+    "@polybridge/protocol": "workspace:*",
+    "@polybridge/shared-memory": "workspace:*",
+    "apache-arrow": "^15.0.2"
+  }
+}

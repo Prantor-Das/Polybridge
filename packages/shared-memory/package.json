@@ -1,0 +1,14 @@
+{
+  "name": "@polybridge/shared-memory",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "apache-arrow": "^15.0.2"
+  }
+}

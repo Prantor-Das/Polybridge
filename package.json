@@ -1,0 +1,20 @@
+{
+  "name": "polybridge-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.19.0",
+  "scripts": {
+    "deps:install": "bash ./scripts/install_deps.sh",
+    "example:run": "bash ./scripts/run_example.sh",
+    "build": "pnpm -r --if-present build",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "example": "pnpm --filter @polybridge/example-basic run start",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.2.4"
+  }
+}
